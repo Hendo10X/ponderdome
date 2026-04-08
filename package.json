@@ -23,7 +23,7 @@
     "date-fns": "^4.1.0",
     "dotenv": "^17.2.3",
     "drizzle-kit": "^0.31.8",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "facehash": "^0.0.5",
     "framer-motion": "^12.26.1",
     "lucide-react": "^0.562.0",
